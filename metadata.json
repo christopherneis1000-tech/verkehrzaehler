@@ -1,0 +1,6 @@
+{
+  "name": "Verkehrszähler",
+  "description": "Ein einfacher, hochgradig lesbarer Zähler für die Verkehrszählung, optimiert für schmale Browserfenster, mit Autos und rosa Plüscheulen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
