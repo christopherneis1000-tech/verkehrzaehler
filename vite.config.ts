@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/verkehrszaehler/',
+    base: '/verkehrzaehler/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
